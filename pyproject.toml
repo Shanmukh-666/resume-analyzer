@@ -1,0 +1,12 @@
+[project]
+name = "resume-analyzer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "joblib>=1.5.3",
+    "pypdf>=6.13.2",
+    "scikit-learn>=1.9.0",
+    "streamlit>=1.58.0",
+]
